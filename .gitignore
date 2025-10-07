@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+venv/
+*.log
+media/
+staticfiles/
+static/
+.idea/
